@@ -1,0 +1,145 @@
+{
+  "mainCuts": [
+    {
+      "id": "corte-masculino",
+      "name": "Corte Masculino",
+      "categoryLabel": "Corte Principal",
+      "duration": "45 min",
+      "priceReais": 40,
+      "description": "Corte sob medida na tesoura, máquina ou navalha — degradê ou social com acabamento (pezinho) e sobrancelha já inclusos.",
+      "includedNote": "Acabamento (pezinho) e sobrancelha já inclusos no corte.",
+      "featured": true,
+      "iconKey": "scissors"
+    },
+    {
+      "id": "corte-freestyle",
+      "name": "Corte + Freestyle",
+      "categoryLabel": "Corte + Arte na Navalha",
+      "duration": "50 min",
+      "priceReais": 50,
+      "description": "Degradê limpo combinado com risco lateral ou desenho freestyle artístico personalizado na navalha, com pezinho e sobrancelha inclusos.",
+      "includedNote": "Acabamento (pezinho) e sobrancelha já inclusos no corte.",
+      "featured": false,
+      "iconKey": "sparkles"
+    },
+    {
+      "id": "corte-barba",
+      "name": "Corte + Barba",
+      "categoryLabel": "Combo Completo",
+      "duration": "70 min",
+      "priceReais": 65,
+      "description": "Corte masculino completo aliado ao alinhamento e desenho da barba na navalha, mantendo o visual harmônico com pezinho e sobrancelha inclusos.",
+      "includedNote": "Acabamento (pezinho) e sobrancelha já inclusos no corte.",
+      "featured": true,
+      "iconKey": "flame"
+    },
+    {
+      "id": "corte-penteado",
+      "name": "Corte + Penteado",
+      "categoryLabel": "Corte + Finalização",
+      "duration": "70 min",
+      "priceReais": 75,
+      "description": "Corte masculino com escovação direcionada, modelagem estruturada de topete ou penteado social e finalização duradoura.",
+      "includedNote": "Acabamento (pezinho) e sobrancelha já inclusos no corte.",
+      "featured": false,
+      "iconKey": "wind"
+    }
+  ],
+  "addons": [
+    {
+      "id": "barba-e-bigode",
+      "name": "Barba e Bigode",
+      "categoryLabel": "Adicional",
+      "duration": "20 min",
+      "priceReais": 10,
+      "description": "Aparagem e alinhamento preciso de barba e bigode na máquina e navalha para manter o visual limpo.",
+      "iconKey": "user"
+    },
+    {
+      "id": "barba-preenchida",
+      "name": "Barba Preenchida",
+      "categoryLabel": "Adicional",
+      "duration": "25 min",
+      "priceReais": 10,
+      "description": "Desenho e modelagem estratégica para destacar o volume da barba com linhas simétricas e definidas.",
+      "iconKey": "sparkles"
+    },
+    {
+      "id": "barboterapia",
+      "name": "Barboterapia",
+      "categoryLabel": "Adicional",
+      "duration": "30 min",
+      "priceReais": 15,
+      "description": "Cuidado completo com toalha quente, espuma hidratante, relaxamento facial e finalização com balm e óleo.",
+      "iconKey": "flame"
+    },
+    {
+      "id": "pigmentacao",
+      "name": "Pigmentação",
+      "categoryLabel": "Adicional",
+      "duration": "15 min",
+      "priceReais": 5,
+      "description": "Realce natural para disfarçar falhas e valorizar os contornos do corte ou da barba.",
+      "iconKey": "droplets"
+    },
+    {
+      "id": "penteado",
+      "name": "Penteado (Opcional)",
+      "categoryLabel": "Adicional",
+      "duration": "25 min",
+      "priceReais": 35,
+      "description": "Escovação, modelagem e finalização com pomada ou fixador para deixar o topete ou penteado estruturado para qualquer ocasião.",
+      "iconKey": "wind"
+    }
+  ],
+  "smoothingBotox": [
+    {
+      "id": "alisamento",
+      "name": "Alisamento",
+      "categoryLabel": "Alisamento & Botox",
+      "duration": "30 min",
+      "priceReais": 15,
+      "description": "Alinhamento dos fios para reduzir o volume excessivo, facilitar o penteado diário e deixar o corte mais assentado.",
+      "iconKey": "wind"
+    },
+    {
+      "id": "botox-capilar",
+      "name": "Botox Capilar",
+      "categoryLabel": "Alisamento & Botox",
+      "duration": "35 min",
+      "priceReais": 20,
+      "description": "Tratamento reconstrutor que reduz o frizz, devolve brilho, maciez e deixa o cabelo com aspecto saudável e disciplinado.",
+      "iconKey": "sparkles"
+    }
+  ],
+  "monthlyPlans": [
+    {
+      "id": "plano-basico",
+      "name": "Plano Básico Mensal",
+      "badgeLabel": "Apenas Corte",
+      "priceReais": 90,
+      "billingCycle": "/mês",
+      "description": "Ideal para quem gosta de manter o degradê sempre alinhado o mês inteiro.",
+      "featured": false,
+      "features": [
+        "Corte masculino quantas vezes quiser no mês",
+        "Acabamento (pezinho) e sobrancelha inclusos",
+        "Agendamento prioritário pelo WhatsApp"
+      ]
+    },
+    {
+      "id": "plano-premium",
+      "name": "Plano Premium Mensal",
+      "badgeLabel": "Cabelo + Barba",
+      "priceReais": 129,
+      "billingCycle": "/mês",
+      "description": "Pacote completo para estar com cabelo e barba impecáveis todas as semanas.",
+      "featured": true,
+      "features": [
+        "Cabelo e barba quantas vezes quiser no mês",
+        "Acabamento (pezinho) e sobrancelha inclusos",
+        "Agendamento prioritário pelo WhatsApp"
+      ]
+    }
+  ]
+}

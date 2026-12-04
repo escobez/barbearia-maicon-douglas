@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #0A0A0C;
+  --color-graphite: #141418;
+  --color-royal: #2563EB;
+  --color-navy: #1E3A8A;
+  --color-crimson: #DC2626;
+  --color-crisp: #F8FAFC;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #0A0A0C;
+    color: #F8FAFC;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Native dark color scheme for date inputs and selects */
+  input[type="date"],
+  select {
+    color-scheme: dark;
+  }
+}
+
+/* Subtle animated barber pole diagonal stripe using GPU-composited transform */
+@keyframes barber-pole-slide {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-56.5685px, 0, 0);
+  }
+}
+
+.barber-pole-track {
+  width: calc(100% + 120px);
+  height: 100%;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #DC2626 0px,
+    #DC2626 10px,
+    #F8FAFC 10px,
+    #F8FAFC 20px,
+    #1E3A8A 20px,
+    #1E3A8A 30px,
+    #F8FAFC 30px,
+    #F8FAFC 40px
+  );
+  animation: barber-pole-slide 3.2s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .barber-pole-track {
+    animation: none;
+  }
+}

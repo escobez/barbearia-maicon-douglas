@@ -1,0 +1,124 @@
+{
+  "photos": [
+    {
+      "id": "freestyle-estrela",
+      "title": "Degradê com Freestyle Estrela",
+      "category": "Corte + Freestyle · R$ 50",
+      "targetServiceId": "corte-freestyle",
+      "description": "Fade limpo na navalha combinado a desenho freestyle artístico em estrela na lateral.",
+      "imageUrl": "/assets/aistudio/foto6_67488521.jfif",
+      "alt": "Corte masculino degradê com desenho freestyle de estrela na lateral feito por Maicon Douglas",
+      "focalPoint": "top"
+    },
+    {
+      "id": "fade-barba-alinhada",
+      "title": "Corte Masculino & Barba Alinhada",
+      "category": "Corte + Barba · R$ 65",
+      "targetServiceId": "corte-barba",
+      "description": "Degradê alto bem conectado ao topo e barba desenhada na navalha com contorno limpo.",
+      "imageUrl": "/assets/aistudio/foto5_7b59467e.jfif",
+      "alt": "Corte masculino degradê com barba e bigode alinhados na navalha",
+      "focalPoint": "top"
+    },
+    {
+      "id": "freestyle-coroa",
+      "title": "Degradê com Freestyle Coroa",
+      "category": "Corte + Freestyle · R$ 50",
+      "targetServiceId": "corte-freestyle",
+      "description": "Sombreado em degradê navalhado na nuca com acabamento preciso em desenho de coroa.",
+      "imageUrl": "/assets/aistudio/foto3_da3b4fd5.jfif",
+      "alt": "Corte masculino degradê na nuca com desenho freestyle de coroa",
+      "focalPoint": "top"
+    },
+    {
+      "id": "risco-duplo-nuca",
+      "title": "Degradê com Risco Duplo na Nuca",
+      "category": "Corte + Freestyle · R$ 50",
+      "targetServiceId": "corte-freestyle",
+      "description": "Transição gradual na lateral com risco duplo marcante e pezinho bem definido.",
+      "imageUrl": "/assets/aistudio/Gemini_Generated_Image_wndpyswndpyswndp_c1139434.jfif",
+      "alt": "Corte masculino degradê com risco duplo detalhado na nuca",
+      "focalPoint": "top"
+    },
+    {
+      "id": "fade-barba-preenchida",
+      "title": "Fade Limpo & Barba Contornada",
+      "category": "Corte + Barba · R$ 65",
+      "targetServiceId": "corte-barba",
+      "description": "Degradê lateral suave integrado ao desenho marcante da barba e bigode na navalha.",
+      "imageUrl": "/assets/aistudio/foto2_3090bf14.jfif",
+      "alt": "Corte masculino fade limpo com barba preenchida e contornada",
+      "focalPoint": "top"
+    },
+    {
+      "id": "corte-penteado-modelado",
+      "title": "Corte + Penteado Modelado",
+      "category": "Corte + Penteado · R$ 75",
+      "targetServiceId": "corte-penteado",
+      "description": "Maicon Douglas finalizando topete estruturado com escova e pomada sobre degradê navalhado limpo.",
+      "imageUrl": "/assets/aistudio/foto7_47ff6b70.jpeg",
+      "alt": "Maicon Douglas modelando corte masculino com topete estruturado e degradê lateral",
+      "focalPoint": "center"
+    },
+    {
+      "id": "freestyle-seta-infantil",
+      "title": "Fade com Freestyle Geométrico",
+      "category": "Corte + Freestyle · R$ 50",
+      "targetServiceId": "corte-freestyle",
+      "description": "Degradê lateral limpo com traço freestyle geométrico em seta e contorno frontal bem marcado.",
+      "imageUrl": "/assets/aistudio/foto5_e25e48c8.jpeg",
+      "alt": "Corte degradê lateral com desenho freestyle geométrico feito na navalha",
+      "focalPoint": "top"
+    },
+    {
+      "id": "fade-barba-navalhada-esq",
+      "title": "Degradê & Barba na Navalha",
+      "category": "Corte + Barba · R$ 65",
+      "targetServiceId": "corte-barba",
+      "description": "Perfil esquerdo com transição gradual limpa, topo penteado e barba alinhada com precisão.",
+      "imageUrl": "/assets/aistudio/foto4_9ead8cb2.jpeg",
+      "alt": "Perfil esquerdo de corte degradê com barba e bigode alinhados na navalha",
+      "focalPoint": "top"
+    },
+    {
+      "id": "fade-barba-navalhada-dir",
+      "title": "Fade Médio & Barba Simétrica",
+      "category": "Corte + Barba · R$ 65",
+      "targetServiceId": "corte-barba",
+      "description": "Perfil direito destacando a simetria do degradê alto conectado ao contorno desenhado da barba.",
+      "imageUrl": "/assets/aistudio/foto3_781c311a.jpeg",
+      "alt": "Perfil direito de corte degradê alto com barba contornada na navalha",
+      "focalPoint": "top"
+    },
+    {
+      "id": "skin-fade-topete-dir",
+      "title": "Skin Fade Navalhado & Topete",
+      "category": "Corte Masculino · R$ 40",
+      "targetServiceId": "corte-masculino",
+      "description": "Lateral raspada na zero navalhada com degradê suave e volume natural alinhado no topo.",
+      "imageUrl": "/assets/aistudio/foto2_9e301c90.jpeg",
+      "alt": "Corte masculino skin fade na navalha com topete estruturado",
+      "focalPoint": "top"
+    },
+    {
+      "id": "skin-fade-lateral-esq",
+      "title": "Degradê Alto com Pezinho Limpo",
+      "category": "Corte Masculino · R$ 40",
+      "targetServiceId": "corte-masculino",
+      "description": "Disfarce uniforme sem marcações com testa e costeleta desenhadas na lâmina.",
+      "imageUrl": "/assets/aistudio/foto1_47aa8cee.jpeg",
+      "alt": "Corte masculino degradê alto com acabamento limpo na testa e lateral",
+      "focalPoint": "top"
+    },
+    {
+      "id": "freestyle-tracos-lateral",
+      "title": "Degradê com Traços Freestyle",
+      "category": "Corte + Freestyle · R$ 50",
+      "targetServiceId": "corte-freestyle",
+      "description": "Detalhe próximo do desenho artístico na lateral integrado ao disfarce em degradê na nuca.",
+      "imageUrl": "/assets/aistudio/foto6_e95c2a84.jpeg",
+      "alt": "Detalhe de corte masculino degradê com desenho freestyle artístico na lateral",
+      "focalPoint": "top"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+# ==============================================================================
+# CONFIGURAÇÃO DO DECAP CMS — BARBEARIA MAICON DOUGLAS
+# Interface 100% em Português (pt) para edição visual sem mexer em código.
+# ==============================================================================
+
+locale: 'pt'
+
+# ------------------------------------------------------------------------------
+# AUTENTICAÇÃO GRATUITA VIA DECAPBRIDGE (Login com E-mail e Senha ou Google)
+# 1. Crie uma conta gratuita em https://decapbridge.com
+# 2. Conecte seu repositório do GitHub e copie o "Site ID" gerado
+# 3. Substitua SEU-USUARIO-GITHUB/SEU-REPOSITORIO e SEU-SITE-ID-DECAPBRIDGE abaixo
+# ------------------------------------------------------------------------------
+backend:
+  name: git-gateway
+  repo: SEU-USUARIO-GITHUB/SEU-REPOSITORIO
+  branch: main
+  auth_type: pkce
+  base_url: https://auth.decapbridge.com
+  auth_endpoint: /sites/SEU-SITE-ID-DECAPBRIDGE/pkce
+  auth_token_endpoint: /sites/SEU-SITE-ID-DECAPBRIDGE/token
+  gateway_url: https://gateway.decapbridge.com
+
+# ------------------------------------------------------------------------------
+# ALTERNATIVA GRATUITA OPCIONAL: PROVEDOR GITHUB + CLOUDFLARE WORKERS OAUTH
+# Caso prefira autenticar diretamente com a conta GitHub usando um Worker
+# gratuito no Cloudflare (ex: sveltia-cms-auth / netlify-cms-github-oauth-provider),
+# comente o bloco `backend:` acima e descomente o bloco abaixo:
+#
+# backend:
+#   name: github
+#   repo: SEU-USUARIO-GITHUB/SEU-REPOSITORIO
+#   branch: main
+#   base_url: https://seu-worker-oauth.seu-usuario.workers.dev
+#   auth_endpoint: /auth
+# ------------------------------------------------------------------------------
+
+# Pasta onde as novas fotos enviadas pelo painel serão salvas no repositório
+media_folder: "public/assets/uploads"
+# Caminho público salvo nos JSONs (o site resolve automaticamente para subpastas)
+public_folder: "/assets/uploads"
+
+collections:
+  # ============================================================================
+  # COLEÇÃO 1: INFORMAÇÕES GERAIS, HERO, SOBRE E TÍTULOS
+  # ============================================================================
+  - name: "configuracoes"
+    label: "Informações Gerais & Textos"
+    label_singular: "Configuração"
+    description: "Edite nome, WhatsApp, endereço, horários, redes sociais, capa e biografia do Maicon Douglas."
+    files:
+      - name: "site_content"
+        label: "Dados Gerais, Capa e Sobre o Barbeiro"
+        file: "src/data/siteContent.json"
+        format: "json"
+        fields:
+          - name: "brand"
+            label: "Marca e Identidade"
+            widget: "object"
+            fields:
+              - { name: "brandName", label: "Nome Principal no Menu e Rodapé", widget: "string", default: "MAICON DOUGLAS" }
+              - { name: "brandSuffix", label: "Subtítulo da Marca (Menu e Rodapé)", widget: "string", default: "BARBEARIA" }
+              - { name: "fullName", label: "Nome Completo da Barbearia", widget: "string", default: "Barbearia Maicon Douglas" }
+              - { name: "tagline", label: "Frase de Especialidade / Slogan", widget: "string", default: "Especialista em Degradê e Navalha" }
+              - { name: "cityShort", label: "Bairro e Cidade", widget: "string", default: "Jardim Peri, São Paulo" }
+              - { name: "copyrightOwner", label: "Nome no Rodapé (Direitos Autorais)", widget: "string", default: "Barbearia Maicon Douglas" }
+
+          - name: "contact"
+            label: "WhatsApp, Endereço e Horários"
+            widget: "object"
+            fields:
+              - name: "whatsappNumber"
+                label: "Número do WhatsApp (somente dígitos com DDI 55 + DDD)"
+                widget: "string"
+                hint: "Exemplo: 5511964365216 (sem espaços, traços ou parênteses)."
+              - name: "whatsappDisplay"
+                label: "WhatsApp para Exibição no Site"
+                widget: "string"
+                hint: "Exemplo: (11) 96436-5216"
+              - name: "address"
+                label: "Endereço Completo"
+                widget: "string"
+              - name: "hours"
+                label: "Horário de Atendimento"
+                widget: "string"
+                hint: "Exemplo: Das 09h00 às 20h00"
+              - name: "hoursNote"
+                label: "Observação sobre o Atendimento"
+                widget: "string"
+              - name: "mapsDirectUrl"
+                label: "Link Direto do Google Maps"
+                widget: "string"
+                hint: "Link curto compartilhado do Google Maps (maps.app.goo.gl/...)."
+              - name: "mapsEmbedUrl"
+                label: "Link de Incorporação do Mapa (Iframe Google Maps)"
+                widget: "string"
+                required: false
+
+          - name: "social"
+            label: "Redes Sociais (Instagram)"
+            widget: "object"
+            fields:
+              - { name: "instagramPrimaryHandle", label: "Instagram Principal (@)", widget: "string" }
+              - { name: "instagramPrimaryUrl", label: "Link do Instagram Principal", widget: "string" }
+              - { name: "instagramBackupHandle", label: "Instagram Reserva (@)", widget: "string", required: false }
+              - { name: "instagramBackupUrl", label: "Link do Instagram Reserva", widget: "string", required: false }
+
+          - name: "media"
+            label: "Logo e Imagem de Fundo do Topo (Hero)"
+            widget: "object"
+            fields:
+              - { name: "logoImage", label: "Logo da Barbearia", widget: "image" }
+              - { name: "heroImage", label: "Foto de Fundo da Capa Principal", widget: "image" }
+
+          - name: "hero"
+            label: "Capa Principal (Início do Site)"
+            widget: "object"
+            fields:
+              - { name: "headlineLine1", label: "Título Principal (Linha 1)", widget: "string" }
+              - { name: "headlineLine2", label: "Título Principal (Linha 2)", widget: "string" }
+              - { name: "subtitle", label: "Texto de Apresentação", widget: "text" }
+              - { name: "primaryCtaLabel", label: "Texto do Botão Principal (Vermelho)", widget: "string" }
+              - { name: "secondaryCtaLabel", label: "Texto do Botão Secundário (Azul)", widget: "string" }
+              - name: "highlights"
+                label: "3 Destaques Abaixo dos Botões"
+                widget: "list"
+                max: 3
+                min: 1
+                fields:
+                  - { name: "title", label: "Título do Destaque", widget: "string" }
+                  - { name: "description", label: "Descrição Curta", widget: "text" }
+
+          - name: "about"
+            label: "Seção Sobre o Barbeiro"
+            widget: "object"
+            fields:
+              - { name: "kicker", label: "Subtítulo Acima do Título", widget: "string" }
+              - { name: "heading", label: "Título da Seção", widget: "string" }
+              - { name: "barberName", label: "Nome do Barbeiro", widget: "string" }
+              - { name: "barberSpecialty", label: "Especialidade na Legenda da Foto", widget: "string" }
+              - { name: "portraitImage", label: "Foto do Barbeiro (ao lado da Bio)", widget: "image" }
+              - { name: "bioHeadline", label: "Linha 1 da Biografia", widget: "string" }
+              - { name: "bioText", label: "Texto Principal da Biografia", widget: "text" }
+              - { name: "bioLinkText", label: "Texto do Link para Agendamento", widget: "string" }
+              - name: "pillars"
+                label: "Pilares / Diferenciais do Atendimento"
+                widget: "list"
+                fields:
+                  - { name: "number", label: "Número (ex: 01)", widget: "string", default: "01" }
+                  - { name: "title", label: "Título", widget: "string" }
+                  - { name: "description", label: "Descrição", widget: "text" }
+
+          - name: "sections"
+            label: "Títulos das Demais Seções do Site"
+            widget: "object"
+            fields:
+              - { name: "servicesKicker", label: "Serviços — Sobretítulo", widget: "string" }
+              - { name: "servicesHeading", label: "Serviços — Título Principal", widget: "string" }
+              - { name: "servicesSubtitle", label: "Serviços — Subtítulo", widget: "text" }
+              - { name: "galleryKicker", label: "Galeria — Sobretítulo", widget: "string" }
+              - { name: "galleryHeading", label: "Galeria — Título Principal", widget: "string" }
+              - { name: "gallerySubtitle", label: "Galeria — Subtítulo", widget: "text" }
+              - { name: "bookingKicker", label: "Agendamento — Sobretítulo", widget: "string" }
+              - { name: "bookingHeading", label: "Agendamento — Título Principal", widget: "string" }
+              - { name: "bookingSubtitle", label: "Agendamento — Subtítulo", widget: "text" }
+              - { name: "locationKicker", label: "Localização — Sobretítulo", widget: "string" }
+              - { name: "locationHeading", label: "Localização — Título Principal", widget: "string" }
+
+          - name: "bookingPeriods"
+            label: "Períodos de Agendamento (Manhã, Tarde, Noite)"
+            widget: "list"
+            fields:
+              - { name: "id", label: "Texto Enviado no WhatsApp", widget: "string", hint: "Ex: Manhã (09h – 12h)" }
+              - { name: "label", label: "Nome do Botão", widget: "string", hint: "Ex: Manhã" }
+              - { name: "range", label: "Faixa de Horário", widget: "string", hint: "Ex: 09h – 12h" }
+
+  # ============================================================================
+  # COLEÇÃO 2: TABELA DE PREÇOS (CORTES, ADICIONAIS, BOTOX E PLANOS)
+  # ============================================================================
+  - name: "servicos"
+    label: "Serviços, Preços & Planos"
+    label_singular: "Tabela de Preços"
+    description: "Adicione, edite ou remova cortes, adicionais, alisamento/botox e planos mensais."
+    files:
+      - name: "services_table"
+        label: "Cortes, Adicionais, Botox e Planos Mensais"
+        file: "src/data/services.json"
+        format: "json"
+        fields:
+          - name: "mainCuts"
+            label: "Cortes e Combos Principais"
+            label_singular: "Corte / Combo"
+            widget: "list"
+            summary: "{{fields.name}} — R$ {{fields.priceReais}} ({{fields.duration}})"
+            fields:
+              - { name: "id", label: "Identificador Único (opcional)", widget: "string", required: false, hint: "Deixe em branco ao criar um item novo que o site gera automaticamente." }
+              - { name: "name", label: "Nome do Corte / Combo", widget: "string" }
+              - { name: "categoryLabel", label: "Subtítulo da Categoria", widget: "string", default: "Corte Principal" }
+              - { name: "duration", label: "Tempo Estimado", widget: "string", default: "45 min", hint: "Exemplo: 45 min ou 1h10" }
+              - { name: "priceReais", label: "Preço em Reais (apenas número)", widget: "number", value_type: "float", min: 0, hint: "Exemplo: digite 40 para R$ 40,00 ou 65 para R$ 65,00." }
+              - { name: "description", label: "Descrição Breve", widget: "text" }
+              - { name: "includedNote", label: "Observação de Itens Inclusos", widget: "string", required: false, default: "Acabamento (pezinho) e sobrancelha já inclusos no corte." }
+              - { name: "featured", label: "Destacar Card com Borda Azul", widget: "boolean", default: false }
+              - name: "iconKey"
+                label: "Ícone do Card"
+                widget: "select"
+                default: "scissors"
+                options:
+                  - { label: "Tesoura (Corte)", value: "scissors" }
+                  - { label: "Brilhos (Freestyle / Botox)", value: "sparkles" }
+                  - { label: "Chama (Combo / Barboterapia)", value: "flame" }
+                  - { label: "Vento / Secador (Penteado / Alisamento)", value: "wind" }
+                  - { label: "Rosto (Barba)", value: "user" }
+                  - { label: "Gotas (Pigmentação)", value: "droplets" }
+
+          - name: "addons"
+            label: "Adicionais Opcionais (Barba, Pigmentação, Penteado)"
+            label_singular: "Adicional"
+            widget: "list"
+            summary: "{{fields.name}} — R$ {{fields.priceReais}} ({{fields.duration}})"
+            fields:
+              - { name: "id", label: "Identificador Único (opcional)", widget: "string", required: false }
+              - { name: "name", label: "Nome do Adicional", widget: "string" }
+              - { name: "categoryLabel", label: "Rótulo da Categoria", widget: "string", default: "Adicional" }
+              - { name: "duration", label: "Tempo Estimado", widget: "string", default: "20 min" }
+              - { name: "priceReais", label: "Preço em Reais (apenas número)", widget: "number", value_type: "float", min: 0 }
+              - { name: "description", label: "Descrição Breve", widget: "text" }
+              - name: "iconKey"
+                label: "Ícone do Card"
+                widget: "select"
+                default: "sparkles"
+                options:
+                  - { label: "Rosto (Barba)", value: "user" }
+                  - { label: "Brilhos (Freestyle / Barba Preenchida)", value: "sparkles" }
+                  - { label: "Chama (Barboterapia)", value: "flame" }
+                  - { label: "Gotas (Pigmentação)", value: "droplets" }
+                  - { label: "Vento / Secador (Penteado)", value: "wind" }
+                  - { label: "Tesoura", value: "scissors" }
+
+          - name: "smoothingBotox"
+            label: "Categoria: Alisamento & Botox"
+            label_singular: "Tratamento"
+            widget: "list"
+            summary: "{{fields.name}} — R$ {{fields.priceReais}} ({{fields.duration}})"
+            fields:
+              - { name: "id", label: "Identificador Único (opcional)", widget: "string", required: false }
+              - { name: "name", label: "Nome do Tratamento", widget: "string" }
+              - { name: "categoryLabel", label: "Rótulo da Categoria", widget: "string", default: "Alisamento & Botox" }
+              - { name: "duration", label: "Tempo Estimado", widget: "string", default: "30 min" }
+              - { name: "priceReais", label: "Preço em Reais (apenas número)", widget: "number", value_type: "float", min: 0 }
+              - { name: "description", label: "Descrição Breve", widget: "text" }
+              - name: "iconKey"
+                label: "Ícone do Card"
+                widget: "select"
+                default: "wind"
+                options:
+                  - { label: "Vento / Secador (Alisamento)", value: "wind" }
+                  - { label: "Brilhos (Botox Capilar)", value: "sparkles" }
+                  - { label: "Gotas", value: "droplets" }
+
+          - name: "monthlyPlans"
+            label: "Categoria: Planos Mensais"
+            label_singular: "Plano Mensal"
+            widget: "list"
+            summary: "{{fields.name}} — R$ {{fields.priceReais}}{{fields.billingCycle}}"
+            fields:
+              - { name: "id", label: "Identificador Único (opcional)", widget: "string", required: false }
+              - { name: "name", label: "Nome do Plano", widget: "string" }
+              - { name: "badgeLabel", label: "Resumo do Plano (ex: Apenas Corte)", widget: "string" }
+              - { name: "priceReais", label: "Valor Mensal em Reais (apenas número)", widget: "number", value_type: "float", min: 0 }
+              - { name: "billingCycle", label: "Período de Cobrança", widget: "string", default: "/mês" }
+              - { name: "description", label: "Descrição do Plano", widget: "text" }
+              - { name: "featured", label: "Destacar como Plano Mais Completo", widget: "boolean", default: false }
+              - name: "features"
+                label: "Benefícios Inclusos no Plano"
+                widget: "list"
+                field: { name: "feature", label: "Benefício", widget: "string" }
+
+  # ============================================================================
+  # COLEÇÃO 3: GALERIA / PORTFÓLIO DE CORTES E AMBIENTE
+  # ============================================================================
+  - name: "galeria"
+    label: "Galeria & Portfólio"
+    label_singular: "Galeria"
+    description: "Envie, reorganize ou remova fotos dos cortes e do espaço da barbearia."
+    files:
+      - name: "gallery_photos"
+        label: "Fotos de Cortes e da Barbearia"
+        file: "src/data/gallery.json"
+        format: "json"
+        fields:
+          - name: "photos"
+            label: "Fotos da Galeria"
+            label_singular: "Foto"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.category}})"
+            fields:
+              - { name: "id", label: "Identificador Único (opcional)", widget: "string", required: false }
+              - { name: "title", label: "Título da Foto", widget: "string" }
+              - { name: "category", label: "Serviço e Valor Exibido (ex: Corte + Barba · R$ 65)", widget: "string" }
+              - name: "targetServiceId"
+                label: "Ao clicar em 'Agendar este Estilo', pré-selecionar:"
+                widget: "select"
+                required: false
+                default: "corte-masculino"
+                options:
+                  - { label: "Corte Masculino", value: "corte-masculino" }
+                  - { label: "Corte + Freestyle", value: "corte-freestyle" }
+                  - { label: "Corte + Barba", value: "corte-barba" }
+                  - { label: "Corte + Penteado", value: "corte-penteado" }
+              - { name: "description", label: "Descrição do Trabalho", widget: "text" }
+              - { name: "imageUrl", label: "Foto do Corte ou Barbearia", widget: "image" }
+              - { name: "alt", label: "Texto Alternativo (Descrição para Acessibilidade)", widget: "string" }
+              - name: "focalPoint"
+                label: "Enquadramento da Foto no Card"
+                widget: "select"
+                default: "top"
+                options:
+                  - { label: "Priorizar o Topo / Cabeça", value: "top" }
+                  - { label: "Centralizar Foto", value: "center" }

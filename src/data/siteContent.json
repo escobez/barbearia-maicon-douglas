@@ -1,0 +1,107 @@
+{
+  "brand": {
+    "brandName": "MAICON DOUGLAS",
+    "brandSuffix": "BARBEARIA",
+    "fullName": "Barbearia Maicon Douglas",
+    "tagline": "Especialista em Degradê e Navalha",
+    "cityShort": "Jardim Peri, São Paulo",
+    "copyrightOwner": "Barbearia Maicon Douglas"
+  },
+  "contact": {
+    "whatsappNumber": "5511964365216",
+    "whatsappDisplay": "(11) 96436-5216",
+    "address": "Gervásio Leite Rebelo, 1316 - Jardim Peri, São Paulo - SP, 02675-050",
+    "hours": "Das 09h00 às 20h00",
+    "hoursNote": "Atendimento preferencial com horário agendado pelo WhatsApp.",
+    "mapsDirectUrl": "https://maps.app.goo.gl/5LjtHod1E314ZAHw9",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=Gerv%C3%A1sio%20Leite%20Rebelo%2C%201316%20-%20Jardim%20Peri%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2002675-050&t=&z=16&ie=UTF8&iwloc=&output=embed"
+  },
+  "social": {
+    "instagramPrimaryHandle": "@maicondouglas092",
+    "instagramPrimaryUrl": "https://www.instagram.com/maicondouglas092?knvt=ZDNlZDc0MzIxNw==",
+    "instagramBackupHandle": "@maicon.douglas092",
+    "instagramBackupUrl": "https://www.instagram.com/maicon.douglas092?dmpr=ZDNlZDc0MzIxNw=="
+  },
+  "media": {
+    "logoImage": "/assets/aistudio/image_e0fe84d5.png",
+    "heroImage": "/assets/aistudio/hero_barbershop_interior.jpg"
+  },
+  "hero": {
+    "headlineLine1": "Estilo na Navalha.",
+    "headlineLine2": "Precisão em Cada Corte.",
+    "subtitle": "Na Barbearia Maicon Douglas, o corte masculino já inclui acabamento (pezinho) e sobrancelha. Complete com adicionais de barba e pigmentação, alisamento, botox capilar ou escolha um de nossos planos mensais.",
+    "primaryCtaLabel": "Agendar pelo WhatsApp",
+    "secondaryCtaLabel": "Ver Cortes, Botox e Planos",
+    "highlights": [
+      {
+        "title": "01. Cortes & Combos na Navalha",
+        "description": "Corte por R$ 40,00, corte + freestyle por R$ 50,00, corte + barba por R$ 65,00 e corte + penteado por R$ 75,00."
+      },
+      {
+        "title": "02. Adicionais, Alisamento & Botox",
+        "description": "Penteado opcional (R$ 35), barba, barboterapia, pigmentação, alisamento e botox."
+      },
+      {
+        "title": "03. Planos Mensais Ilimitados",
+        "description": "Corte quantas vezes quiser no mês a partir de R$ 90,00 ou cabelo e barba por R$ 129,00."
+      }
+    ]
+  },
+  "about": {
+    "kicker": "Sobre o Barbeiro · Precisão e Estilo",
+    "heading": "Conheça o Maicon Douglas",
+    "barberName": "Maicon Douglas",
+    "barberSpecialty": "Especialista em Degradê e Cortes na Navalha",
+    "portraitImage": "/assets/aistudio/foto1_3e409b4a.jfif",
+    "bioHeadline": "Maicon Douglas 💈 Especialista em degradê e cortes na navalha",
+    "bioText": "Precisão no detalhe, resenha leve e respeito ao seu tempo. Seu melhor corte começa aqui!",
+    "bioLinkText": "Marque seu horário!",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Especialista em Degradê e Navalha",
+        "description": "Transições limpas, contorno na lâmina e atenção absoluta em cada ângulo para garantir um corte alinhado por mais tempo."
+      },
+      {
+        "number": "02",
+        "title": "Resenha Leve e Atendimento Direto",
+        "description": "Ambiente descontraído, boa conversa e atendimento pensado para você se sentir à vontade do início ao fim."
+      },
+      {
+        "number": "03",
+        "title": "Respeito ao Seu Tempo",
+        "description": "Agendamento organizado pelo WhatsApp para evitar esperas desnecessárias e entregar pontualidade em cada horário."
+      }
+    ]
+  },
+  "sections": {
+    "servicesKicker": "Tabela Oficial de Serviços e Planos",
+    "servicesHeading": "Cortes, Adicionais, Botox e Planos Mensais",
+    "servicesSubtitle": "Selecione o corte principal, adicione cuidados extras ou escolha um plano mensal para preencher automaticamente seu agendamento pelo WhatsApp.",
+    "galleryKicker": "Portfólio Real · Cortes na Navalha",
+    "galleryHeading": "Galeria de Cortes do Maicon Douglas",
+    "gallerySubtitle": "Trabalhos reais em degradê, freestyle, barba e penteado. Clique em qualquer foto para ampliar.",
+    "bookingKicker": "Agendamento Rápido · Direto no WhatsApp",
+    "bookingHeading": "Marque Seu Horário com o Maicon Douglas",
+    "bookingSubtitle": "Escolha entre atendimento avulso (corte + adicionais/tratamentos) ou plano mensal e envie sua solicitação pronta para o WhatsApp.",
+    "locationKicker": "Onde Estamos · Contato e Funcionamento",
+    "locationHeading": "Localização, Horários e Canais Oficiais"
+  },
+  "bookingPeriods": [
+    {
+      "id": "Manhã (09h – 12h)",
+      "label": "Manhã",
+      "range": "09h – 12h"
+    },
+    {
+      "id": "Tarde (13h – 18h)",
+      "label": "Tarde",
+      "range": "13h – 18h"
+    },
+    {
+      "id": "Noite (18h – 20h)",
+      "label": "Noite",
+      "range": "18h – 20h"
+    }
+  ]
+}
