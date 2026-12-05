@@ -4,6 +4,23 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (
+            event &&
+            typeof event.filename === 'string' &&
+            (event.filename.indexOf('chrome-extension://') === 0 ||
+              event.filename.indexOf('moz-extension://') === 0)
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true,
+      );
+    </script>
     <title>Painel Administrativo | Barbearia Maicon Douglas</title>
   </head>
   <body>

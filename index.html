@@ -3,6 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (
+            event &&
+            typeof event.filename === 'string' &&
+            (event.filename.indexOf('chrome-extension://') === 0 ||
+              event.filename.indexOf('moz-extension://') === 0)
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true,
+      );
+    </script>
     <title>Barbearia Maicon Douglas — Especialista em Degradê e Cortes na Navalha</title>
     <meta
       name="description"

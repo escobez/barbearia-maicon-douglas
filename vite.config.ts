@@ -8,6 +8,22 @@ export default defineConfig(() => {
   return {
     base: './',
     plugins: [
+      {
+        name: 'serve-decap-admin-dev',
+        configureServer(server) {
+          server.middlewares.use((req, res, next) => {
+            if (req.url === '/admin') {
+              res.writeHead(302, { Location: '/admin/' });
+              res.end();
+              return;
+            }
+            if (req.url === '/admin/' || req.url?.startsWith('/admin/?')) {
+              req.url = '/admin/index.html';
+            }
+            next();
+          });
+        },
+      },
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
